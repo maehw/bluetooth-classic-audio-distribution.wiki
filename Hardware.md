@@ -2,7 +2,7 @@
 
 Hardware block diagram _(draft)_
 
-![Hardware block diagram](https://user-images.githubusercontent.com/6305922/171636480-54880ede-f0f6-4af4-bf28-60f09e3dd05d.png)
+![Hardware block diagram](https://user-images.githubusercontent.com/6305922/171690712-bfdc5f8c-22a1-42c1-9882-097a9e136e5a.png)
 
 
 # Bluetooth audio chipsets
