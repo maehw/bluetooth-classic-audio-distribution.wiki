@@ -1,3 +1,5 @@
+## User Stories working with Bluetooth Classic Audio out of the box
+
 1. As a user I want to connect my wireless Bluetooth headphones to my smartphone so that I can listen to music/ a podcast.
 
    ![single-end](https://user-images.githubusercontent.com/6305922/171515503-ced88444-0a4e-4aab-893e-2494719cc2f3.png)
@@ -12,6 +14,7 @@
    _(This user story is covered by Bluetooth Classic Audio as the manufacturers have implemented workarounds for the limitation of the end-to-end connections.)_
 
 
+## User Stories NOT working with Bluetooth Classic Audio out of the box
 
 1. As a user I want to connect two wireless Bluetooth headphones to my smartphone so that I and a friend can both listen to the same music/podcast in parallel.
 
@@ -33,6 +36,14 @@
    _(This user story is **not** covered by Bluetooth Classic Audio but by Bluetooth LE Audio only.)_
 
 
+1. As a user I want to connect one wireless Bluetooth headphone and one wired headphone to my smartphone so that I and a friend can both listen to the same music/podcast in parallel.
 
+   ![only-wired](https://user-images.githubusercontent.com/6305922/171521883-56d59259-20d2-4faa-93ab-c9c971229486.png)
+
+   _(This user story is **not** covered by Bluetooth Classic Audio but by Bluetooth LE Audio only.)_
+
+
+
+## Notes
 
 _Note: The images have been sketched using the online diagramming tool [diagrams.net](https://app.diagrams.net/) and its embedded cliparts._
