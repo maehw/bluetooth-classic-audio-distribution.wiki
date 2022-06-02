@@ -25,7 +25,7 @@
 
    ![dual-end-working-gadget](https://user-images.githubusercontent.com/6305922/171515913-7c7cf3fb-fc4c-4f4b-b1cc-e0181e4bb4fc.png)
 
-   _(However, there is a workaround to make this still work with Bluetooth Classic Audio using a gadget which copies the audio signal to for multipe end-to-end connections.)_
+   _(However, there is a workaround to make this still work with Bluetooth Classic Audio using a gadget which copies the audio signal to multipe end-to-end connections.)_
 
 
 
@@ -35,6 +35,10 @@
 
    _(This user story is **not** covered by Bluetooth Classic Audio but by Bluetooth LE Audio only.)_
 
+   ![multiple-ends-working](https://user-images.githubusercontent.com/6305922/171522235-71016515-62fd-4ab6-ac61-d9e601d81b99.png)
+
+   _(However, there is a workaround to make this still work with Bluetooth Classic Audio using multiple gadgets that copy the audio signal to multipe end-to-end connections.)_
+
 
 1. As a user I want to connect one wireless Bluetooth headphone and one wired headphone to my smartphone so that I and a friend can both listen to the same music/podcast in parallel.
 
@@ -42,6 +46,9 @@
 
    _(This user story is **not** covered by Bluetooth Classic Audio but by Bluetooth LE Audio only.)_
 
+   ![wired-and-wireless](https://user-images.githubusercontent.com/6305922/171522699-fc40ef29-d420-46c2-bdc8-7ec1010de046.png)
+
+   _(However, there is a workaround to make this still work with Bluetooth Classic Audio using a gadget which copies the audio signal to another end-to-end connections and outputs it over a standard 3.5mm stereo audio jack socket.)_
 
 
 ## Notes
