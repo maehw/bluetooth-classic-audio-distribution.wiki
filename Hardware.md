@@ -2,4 +2,4 @@
 
 Hardware block diagram _(draft)_
 
-![Hardware block diagram](https://user-images.githubusercontent.com/6305922/171628304-9b38742d-4ecd-4a90-a980-c7405fa0b524.png)
+![Hardware block diagram](https://user-images.githubusercontent.com/6305922/171636480-54880ede-f0f6-4af4-bf28-60f09e3dd05d.png)
